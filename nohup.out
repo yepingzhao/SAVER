@@ -1,0 +1,9 @@
+Starting DenoIST mixed run
+Project directory: /usr/commondata/public/zhaoyeping/projects/DenoIST
+Log file: /usr/commondata/public/zhaoyeping/projects/DenoIST/logs/denoist_mixed.20260505_234748.log
+Conda environment: denoist-r
+Rscript: /opt/miniforge3/envs/denoist-r/bin/Rscript
+H5AD: data/mixed/mixed_maped.h5ad
+GEM: data/mixed/mixed_maped.gem
+Output directory: data/mixed/denoist_results
+Cores: 4
